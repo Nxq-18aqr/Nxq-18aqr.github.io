@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>白鹭洲书院</title>
+  <style>
+    body {
+      background-color: hwb(208 80% 0%);
+      padding: 24px;
+    }
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      color: rgb(8, 8, 8);
+    }
+    p {
+      color: brown;
+    }
+    .card {
+        display:block;
+        text-decoration: none;
+        border: 1px solid rgb(104, 102, 108);
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    .card:hover { background: rgba(255,255,255,0.95); }
+    .sections {                         
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    }
+  section { background: hsla(0, 0%, 100%, 0.6); border-radius: 8px; padding: 4px 20px 16px; }
+  </style>
+</head>
+<body>
+  <h1>白鹭洲书院</h1>
+  <img src="bailuzhou.webp" alt="白鹭洲书院的棂星门牌坊" width="900">
+  <p>白鹭洲书院位于江西吉安赣江中的白鹭洲上，建于南宋淳祐元年，与庐山白鹿洞书院、铅山鹅湖书院并称江西三大书院。</p>
+</body>
+<div class="sections">
+  <a class="card" href="intro.html"target="_blank">
+    <h2>简要介绍</h2>
+  </a>
+  <a class="card" href="history.html"target="_blank">
+    <h2>历史沿革</h2>
+  </a>
+  <a class="card" href="culture.html"target="_blank">
+    <h2>文化影响</h2>
+  </a>
+  <a class="card" href="scenery.html"target="_blank">
+    <h2>景观特色</h2>
+  </a>
+</div>
+</html>
